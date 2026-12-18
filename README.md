@@ -32,8 +32,10 @@ To develop a C program using the static storage class in a function with a param
   Repeat Step 6 for all function calls.
 ### Step 8:
   Stop
-# Program:
-# Output:
+# Program:<img width="428" height="602" alt="Screenshot 2026-12-19 015203" src="https://github.com/user-attachments/assets/2b11967b-7d97-4966-8c6a-2acd441e52d4" />
+
+# Output:<img width="457" height="32" alt="Screenshot 2026-12-19 015210" src="https://github.com/user-attachments/assets/16ece381-0b3f-479a-ac45-2862d5511424" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -78,8 +80,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the result.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="985" height="827" alt="Screenshot 2026-12-19 015258" src="https://github.com/user-attachments/assets/4df3498a-687a-4537-8e32-943ab7a11911" />
+<img width="717" height="413" alt="Screenshot 2026-12-19 015306" src="https://github.com/user-attachments/assets/49c17315-4d1a-4532-b844-77f51ca766d0" />
+
+# Output:<img width="313" height="250" alt="Screenshot 2026-12-19 015347" src="https://github.com/user-attachments/assets/29037cb0-aa1d-4ef9-8a00-075e232f1e8d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -122,8 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   - **Step 9.2:** If employee salary equals `high`, print employee number, name, and salary.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="790" height="707" alt="Screenshot 2026-12-19 015459" src="https://github.com/user-attachments/assets/035fbaa3-e93b-4c1a-ac8e-fc35c81fe4f1" />
+<img width="597" height="315" alt="Screenshot 2026-12-19 015505" src="https://github.com/user-attachments/assets/e330d45c-4a6c-44f7-9e61-22a6c4886e90" />
+
+# Output:<img width="453" height="520" alt="Screenshot 2026-12-19 015634" src="https://github.com/user-attachments/assets/36fa93be-4126-4a26-957c-5f5501eead6b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,8 +173,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the calculated age (years, months, and days) in the `main` function.
 ### Step 9:
   Stop
-# Program:
-# Output:
+# Program:<img width="858" height="830" alt="Screenshot 2026-12-19 015748" src="https://github.com/user-attachments/assets/fe551c39-a988-4907-87ed-81c640c325ba" />
+
+# Output:<img width="505" height="85" alt="Screenshot 2026-12-19 015821" src="https://github.com/user-attachments/assets/bf635a74-6a96-4ffb-b177-3d574042440f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -201,8 +211,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Access and print the same value using the pointer `ptr` in character format.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="592" height="605" alt="Screenshot 2026-12-19 015917" src="https://github.com/user-attachments/assets/058753e0-a192-42ef-940e-da4c1dcb76a2" />
+
+# Output:<img width="262" height="97" alt="Screenshot 2026-12-19 015934" src="https://github.com/user-attachments/assets/6dc361d1-4876-4f2b-a130-a59c36c9831f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
